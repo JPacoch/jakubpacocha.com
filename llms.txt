@@ -12,18 +12,18 @@
 
 - [From the Cabinet](https://fromthecabinet.com/): Philosophical & theological essay archive.
 - [WideAwake](https://wideawake.jakubpacocha.com/): Zero-dependency Windows keep-awake utility (C# / .NET).
-- [Ostrzółka](https://ostrzolka.vercel.app/): Municipal heritage database for NGOs.
+- [Happy-Edge Disproof](https://happy-edge.jakubpacocha.com/): Disproof of the Parallel-Flip Happy Edge Conjecture for Planar Triangulations - Lean 4 kernel-certified 14-point witness and infinite Ω(n)-gap Half-Zipper family.
 - [OweWho](https://owewho.jakubpacocha.com/): Group expense & travel debt settlement web app.
 - [Cabinet Quotes](https://quotes.fromthecabinet.com/): Distraction-free literary commonplace book.
 - [Gallery](https://gallery.jakubpacocha.com/): Private photography archive.
 
 ## Selected Writing
 
+- [What We Run From](https://fromthecabinet.com/writing/what-we-run-from/) (Nov 2026) - Existentialism
 - [Timon, on authenticity](https://fromthecabinet.com/text.html?slug=dialogue1-on-socmed) (Sep 2026) - Dialogue
 - [The Phenomenology and Certainty](https://fromthecabinet.com/texts/phenomenology-certainty.html) (Apr 2026) - Epistemology
 - [The Wall and Nausea](https://fromthecabinet.com/text.html?slug=the-wall-and-nausea) (Apr 2026) - Existentialism
 - [The Sartrean Trap](https://fromthecabinet.com/text.html?slug=sartrean-trap) (Feb 2026) - Metaphysics
-- [Christocentric Determinism](https://fromthecabinet.com/text.html?slug=christocentric-determinism) (Jan 2026) - Theology
 
 ## Contact & Profiles
 

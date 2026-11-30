@@ -70,12 +70,11 @@
             <path vectorEffect="non-scaling-stroke" d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
           </svg>
         );
-      case "ostrzolka":
+      case "happyEdge":
         return (
           <svg {...common}>
-            <ellipse vectorEffect="non-scaling-stroke" cx="12" cy="5" rx="8" ry="3" />
-            <path vectorEffect="non-scaling-stroke" d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
-            <path vectorEffect="non-scaling-stroke" d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+            <polygon vectorEffect="non-scaling-stroke" points="12 3 21 12 12 21 3 12" />
+            <path vectorEffect="non-scaling-stroke" d="M3 12h18" />
           </svg>
         );
       case "owewho":
@@ -1073,12 +1072,12 @@
     },
     {
       id: "03",
-      icon: "ostrzolka",
-      title: "Ostrzółka",
-      desc: "Municipal heritage database for NGOs",
-      type: "Civic data",
-      url: "https://ostrzolka.vercel.app/",
-      category: "Civic"
+      icon: "happyEdge",
+      title: "Happy-Edge Disproof",
+      desc: "Lean 4 disproof of parallel-flip edge conjecture",
+      type: "Lean 4",
+      url: "https://happy-edge.jakubpacocha.com/",
+      category: "Engineering"
     },
     {
       id: "04",
@@ -1294,39 +1293,39 @@
   const ESSAYS_DATA = [
     {
       id: "01",
-      title: "Timon, on authenticity",
-      category: "Dialogue",
-      date: "Sep 2026",
+      title: "What We Run From",
+      category: "Existentialism",
+      date: "Nov 2026",
       isNew: true,
-      link: "https://fromthecabinet.com/text.html?slug=dialogue1-on-socmed"
+      link: "https://fromthecabinet.com/writing/what-we-run-from/"
     },
     {
       id: "02",
+      title: "Timon, on authenticity",
+      category: "Dialogue",
+      date: "Sep 2026",
+      link: "https://fromthecabinet.com/text.html?slug=dialogue1-on-socmed"
+    },
+    {
+      id: "03",
       title: "The Phenomenology and Certainty",
       category: "Epistemology",
       date: "Apr 2026",
       link: "https://fromthecabinet.com/texts/phenomenology-certainty.html"
     },
     {
-      id: "03",
+      id: "04",
       title: "The Wall and Nausea",
       category: "Existentialism",
       date: "Apr 2026",
       link: "https://fromthecabinet.com/text.html?slug=the-wall-and-nausea"
     },
     {
-      id: "04",
+      id: "05",
       title: "The Sartrean Trap",
       category: "Metaphysics",
       date: "Feb 2026",
       link: "https://fromthecabinet.com/text.html?slug=sartrean-trap"
-    },
-    {
-      id: "05",
-      title: "Christocentric Determinism",
-      category: "Theology",
-      date: "Jan 2026",
-      link: "https://fromthecabinet.com/text.html?slug=christocentric-determinism"
     }
   ];
 
