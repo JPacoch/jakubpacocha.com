@@ -13,7 +13,7 @@
   "icons": [
     {
       "src": "assets/favicon.png",
-      "sizes": "64x64",
+      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     }

@@ -31,6 +31,9 @@
 /assets/favicon.png
   Cache-Control: public, max-age=604800
 
+/assets/favicon.svg
+  Cache-Control: public, max-age=604800
+
 /assets/resume.pdf
   Cache-Control: public, max-age=86400
   X-Robots-Tag: index, follow
