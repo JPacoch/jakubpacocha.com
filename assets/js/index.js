@@ -377,7 +377,19 @@
           </p>
 
           <p>
-            Outside the terminal, I collaborate with local NGOs in Bydgoszcz and write philosophical essays on phenomenology, theology and society at{" "}<br/>
+            Outside the terminal, I collaborate with local NGOs in Bydgoszcz (
+            <a
+              href="https://bydgoskiruchmiejski.pl/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="reveal-link"
+            >
+              <span className="inline-link">Bydgoski Ruch Miejski</span>
+              <span className="reveal-slot" aria-hidden="true">
+                <ArrowUpRightIcon tight className="reveal-glyph w-[0.5em] h-[0.5em]" strokeWidth={1.9} />
+              </span>
+            </a>
+            ) and write philosophical essays on phenomenology, theology and society at{" "}<br/>
             <a
               href="https://fromthecabinet.com/"
               target="_blank"
@@ -1293,39 +1305,39 @@
   const ESSAYS_DATA = [
     {
       id: "01",
-      title: "What We Run From",
-      category: "Existentialism",
-      date: "Nov 2026",
+      title: "Happy New Year",
+      category: "AI",
+      date: "Dec 2026",
       isNew: true,
-      link: "https://fromthecabinet.com/writing/what-we-run-from/"
+      link: "https://fromthecabinet.com/writing/happy-new-year/"
     },
     {
       id: "02",
+      title: "What We Run From",
+      category: "Existentialism",
+      date: "Nov 2026",
+      link: "https://fromthecabinet.com/writing/what-we-run-from/"
+    },
+    {
+      id: "03",
       title: "Timon, on authenticity",
       category: "Dialogue",
       date: "Sep 2026",
       link: "https://fromthecabinet.com/text.html?slug=dialogue1-on-socmed"
     },
     {
-      id: "03",
+      id: "04",
       title: "The Phenomenology and Certainty",
       category: "Epistemology",
       date: "Apr 2026",
       link: "https://fromthecabinet.com/texts/phenomenology-certainty.html"
     },
     {
-      id: "04",
+      id: "05",
       title: "The Wall and Nausea",
       category: "Existentialism",
       date: "Apr 2026",
       link: "https://fromthecabinet.com/text.html?slug=the-wall-and-nausea"
-    },
-    {
-      id: "05",
-      title: "The Sartrean Trap",
-      category: "Metaphysics",
-      date: "Feb 2026",
-      link: "https://fromthecabinet.com/text.html?slug=sartrean-trap"
     }
   ];
 
