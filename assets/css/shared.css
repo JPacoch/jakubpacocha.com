@@ -34,6 +34,9 @@
 
   --shadow-main-curtain: 0px 24px 64px rgba(24, 24, 28, 0.22);
   --main-edge-ring: transparent;
+  --shadow-tile:
+    0px 0px 0px 1px oklch(0 0 0 / 0.06),
+    0px 1px 2px 0px oklch(0 0 0 / 0.04);
 }
 
 html[data-theme="dark"] {
@@ -64,6 +67,7 @@ html[data-theme="dark"] {
 
   --shadow-main-curtain: 0px 24px 64px rgba(0, 0, 0, 0.55);
   --main-edge-ring: rgba(255, 255, 255, 0.07);
+  --shadow-tile: 0px 0px 0px 1px oklch(1 0 0 / 0.08);
 }
 
 html {
@@ -319,6 +323,15 @@ select {
   box-shadow: 0 0 0 1px var(--main-edge-ring), var(--shadow-main-curtain);
 }
 
+.icon-tile {
+  background-color: var(--color-surface);
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-tile);
+  transition-property: transform, background-color, box-shadow;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}
+
 /* Hover effects strictly gated behind hover-capable pointers */
 @media (hover: hover) {
   .inline-link:hover,
@@ -339,6 +352,32 @@ select {
   .hover-light-pill:hover {
     background-color: rgba(255, 255, 255, 0.16);
     border-color: rgba(255, 255, 255, 0.28);
+  }
+
+  .back-link:hover .back-arrow {
+    transform: translateX(-2px);
+  }
+
+  .view-all-link:hover .view-all-arrow {
+    transform: translateX(2px);
+  }
+
+  /* Sibling dimming on list hover */
+  .focus-list:hover .focus-list-item:not(:hover) {
+    opacity: 0.45;
+  }
+
+  .focus-list-item:hover {
+    background-color: var(--color-surface);
+  }
+
+  .focus-list-item:hover .row-arrow {
+    opacity: 1;
+    transform: translate(2px, -2px);
+  }
+
+  .focus-list-item:hover .icon-tile {
+    transform: scale(1.04);
   }
 }
 

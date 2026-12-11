@@ -6,7 +6,7 @@ const vm = require('vm');
 
 /**
  * Extracts a balanced JS array literal for `const <varName> = [...]` from source text,
- * properly respecting string literals, template literals, and comments.
+ * properly respecting string literals, template literals and comments.
  */
 function extractJsArrayLiteral(source, varName) {
   const declRe = new RegExp(`\\b(?:const|let|var)\\s+${varName}\\s*=\\s*\\[`);

@@ -23,15 +23,23 @@
 
   const {
     ArrowUpRightIcon,
+    ArrowRightIcon,
     CopyIcon,
     CheckIcon,
     SunIcon,
     MoonIcon,
     SpeakerIcon,
     SpeakerMutedIcon,
+    ProjectIcon,
     IconSwap,
     PortfolioShell
   } = window.PortfolioUI;
+
+  const {
+    PROJECTS_DATA: ALL_PROJECTS,
+    FEATURED_PROJECTS,
+    PROJECT_CATEGORIES
+  } = window.PortfolioProjects;
 
   // --- PORTFOLIO-SPECIFIC ICONS & GRAPHICS ---
   const FileTextIcon = ({ className = "w-4 h-4" }) => (
@@ -43,66 +51,6 @@
       <path vectorEffect="non-scaling-stroke" d="M16 17H8" />
     </svg>
   );
-
-  // Minimal Monochrome Project Marks (19px glyphs inside 44px tiles)
-  const ProjectIcon = ({ type }) => {
-    const common = {
-      className: "w-[19px] h-[19px] text-ink",
-      viewBox: "0 0 24 24",
-      fill: "none",
-      stroke: "currentColor",
-      strokeWidth: "1.6",
-      strokeLinecap: "round",
-      strokeLinejoin: "round",
-      "aria-hidden": "true"
-    };
-    switch (type) {
-      case "cabinet":
-        return (
-          <svg {...common}>
-            <path vectorEffect="non-scaling-stroke" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
-          </svg>
-        );
-      case "wideawake":
-        return (
-          <svg {...common}>
-            <circle vectorEffect="non-scaling-stroke" cx="12" cy="12" r="3.5" />
-            <path vectorEffect="non-scaling-stroke" d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
-          </svg>
-        );
-      case "happyEdge":
-        return (
-          <svg {...common}>
-            <polygon vectorEffect="non-scaling-stroke" points="12 3 21 12 12 21 3 12" />
-            <path vectorEffect="non-scaling-stroke" d="M3 12h18" />
-          </svg>
-        );
-      case "owewho":
-        return (
-          <svg {...common}>
-            <path vectorEffect="non-scaling-stroke" d="m16 3 4 4-4 4" />
-            <path vectorEffect="non-scaling-stroke" d="M20 7H4" />
-            <path vectorEffect="non-scaling-stroke" d="m8 21-4-4 4-4" />
-            <path vectorEffect="non-scaling-stroke" d="M4 17h16" />
-          </svg>
-        );
-      case "quotes":
-        return (
-          <svg {...common}>
-            <path vectorEffect="non-scaling-stroke" d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6a5 5 0 0 1-5 5" />
-            <path vectorEffect="non-scaling-stroke" d="M20 11h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6a5 5 0 0 1-5 5" />
-          </svg>
-        );
-      default:
-        return (
-          <svg {...common}>
-            <rect vectorEffect="non-scaling-stroke" width="18" height="18" x="3" y="3" rx="2.5" />
-            <circle vectorEffect="non-scaling-stroke" cx="9" cy="9" r="1.5" />
-            <path vectorEffect="non-scaling-stroke" d="m21 15-4.5-4.5a2 2 0 0 0-2.83 0L6 18" />
-          </svg>
-        );
-    }
-  };
 
   // Minimal Paper Thumbnail Glyph
   const PaperThumbnail = ({ variant = 0 }) => {
@@ -1063,65 +1011,6 @@
   };
 
   // --- PROJECTS SECTION ---
-  const PROJECTS_DATA = [
-    {
-      id: "01",
-      icon: "cabinet",
-      title: "From the Cabinet",
-      desc: "Philosophical & theological essay archive",
-      type: "Publication",
-      url: "https://fromthecabinet.com/",
-      category: "Publishing"
-    },
-    {
-      id: "02",
-      icon: "wideawake",
-      title: "WideAwake",
-      desc: "Zero-dependency Windows keep-awake utility",
-      type: "C# / .NET",
-      url: "https://wideawake.jakubpacocha.com/",
-      category: "Engineering"
-    },
-    {
-      id: "03",
-      icon: "happyEdge",
-      title: "Happy-Edge Disproof",
-      desc: "Lean 4 disproof of parallel-flip edge conjecture",
-      type: "Lean 4",
-      url: "https://happy-edge.jakubpacocha.com/",
-      category: "Engineering"
-    },
-    {
-      id: "04",
-      icon: "owewho",
-      title: "OweWho",
-      desc: "Group expense & travel debt settlement",
-      type: "Web app",
-      url: "https://owewho.jakubpacocha.com/",
-      category: "Engineering"
-    },
-    {
-      id: "05",
-      icon: "quotes",
-      title: "Cabinet Quotes",
-      desc: "Distraction-free literary commonplace book",
-      type: "Reader",
-      url: "https://quotes.fromthecabinet.com/",
-      category: "Publishing"
-    },
-    {
-      id: "06",
-      icon: "gallery",
-      title: "Gallery",
-      desc: "Gallery of private photographs ",
-      type: "Photography",
-      url: "https://gallery.jakubpacocha.com/",
-      category: "Civic"
-    }
-  ];
-
-  const PROJECT_CATEGORIES = ["All", "Engineering", "Publishing", "Civic"];
-
   const PROJECT_FILTER_MACHINE = {
     id: "projectFilter",
     initial: "idle",
@@ -1152,8 +1041,8 @@
     const tabRefs = useRef([]);
 
     const filteredProjects = useMemo(() => {
-      if (activeCategory === "All") return PROJECTS_DATA;
-      return PROJECTS_DATA.filter((p) => p.category === activeCategory);
+      if (activeCategory === "All") return FEATURED_PROJECTS;
+      return FEATURED_PROJECTS.filter((p) => p.category === activeCategory);
     }, [activeCategory]);
 
     const completeTransition = useCallback(() => {
@@ -1296,6 +1185,19 @@
               ))}
             </motion.div>
           </AnimatePresence>
+        </div>
+
+        <div className="mt-4 pt-4 border-t border-hairline flex items-center justify-between gap-4">
+          <span className="text-[0.875rem] text-ink-muted tabular-nums">
+            Showing {filteredProjects.length} of {ALL_PROJECTS.length}
+          </span>
+          <a
+            href="/projects"
+            className="view-all-link muted-link inline-flex items-center gap-1.5 text-[0.9375rem] font-medium tracking-normal"
+          >
+            <span>View all projects</span>
+            <ArrowRightIcon className="view-all-arrow w-3.5 h-3.5 transition-transform duration-150 ease-out" />
+          </a>
         </div>
       </motion.section>
     );

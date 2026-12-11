@@ -1,9 +1,10 @@
 (function () {
   try {
     var saved = localStorage.getItem('jp-theme');
-    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (saved === 'dark' || (!saved && prefersDark)) {
+    if (saved !== 'light') {
       document.documentElement.setAttribute('data-theme', 'dark');
     }
-  } catch (e) {}
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
 })();

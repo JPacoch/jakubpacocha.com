@@ -165,6 +165,20 @@
     </svg>
   );
 
+  const ArrowLeftIcon = ({ className = "w-3.5 h-3.5" }) => (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path vectorEffect="non-scaling-stroke" d="m12 19-7-7 7-7" />
+      <path vectorEffect="non-scaling-stroke" d="M19 12H5" />
+    </svg>
+  );
+
+  const ArrowRightIcon = ({ className = "w-3.5 h-3.5" }) => (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path vectorEffect="non-scaling-stroke" d="M5 12h14" />
+      <path vectorEffect="non-scaling-stroke" d="m12 5 7 7-7 7" />
+    </svg>
+  );
+
   const CopyIcon = ({ className = "w-3.5 h-3.5" }) => (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect vectorEffect="non-scaling-stroke" width="13" height="13" x="9" y="9" rx="2" />
@@ -241,6 +255,83 @@
       <path vectorEffect="non-scaling-stroke" d="M9 18c-4.51 2-5-2-7-2" />
     </svg>
   );
+
+  // Minimal Monochrome Project Marks (19px glyphs inside 44px tiles)
+  const ProjectIcon = ({ type }) => {
+    const common = {
+      className: "w-[19px] h-[19px] text-ink",
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: "1.6",
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      "aria-hidden": "true"
+    };
+    switch (type) {
+      case "cabinet":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+          </svg>
+        );
+      case "wideawake":
+        return (
+          <svg {...common}>
+            <circle vectorEffect="non-scaling-stroke" cx="12" cy="12" r="3.5" />
+            <path vectorEffect="non-scaling-stroke" d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+          </svg>
+        );
+      case "happyEdge":
+        return (
+          <svg {...common}>
+            <polygon vectorEffect="non-scaling-stroke" points="12 3 21 12 12 21 3 12" />
+            <path vectorEffect="non-scaling-stroke" d="M3 12h18" />
+          </svg>
+        );
+      case "owewho":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="m16 3 4 4-4 4" />
+            <path vectorEffect="non-scaling-stroke" d="M20 7H4" />
+            <path vectorEffect="non-scaling-stroke" d="m8 21-4-4 4-4" />
+            <path vectorEffect="non-scaling-stroke" d="M4 17h16" />
+          </svg>
+        );
+      case "quotes":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6a5 5 0 0 1-5 5" />
+            <path vectorEffect="non-scaling-stroke" d="M20 11h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6a5 5 0 0 1-5 5" />
+          </svg>
+        );
+      case "ostrzolka":
+        return (
+          <svg {...common}>
+            <ellipse vectorEffect="non-scaling-stroke" cx="12" cy="5" rx="8" ry="3" />
+            <path vectorEffect="non-scaling-stroke" d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+            <path vectorEffect="non-scaling-stroke" d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+          </svg>
+        );
+      case "gallery":
+        return (
+          <svg {...common}>
+            <rect vectorEffect="non-scaling-stroke" width="18" height="18" x="3" y="3" rx="2.5" />
+            <circle vectorEffect="non-scaling-stroke" cx="9" cy="9" r="1.5" />
+            <path vectorEffect="non-scaling-stroke" d="m21 15-4.5-4.5a2 2 0 0 0-2.83 0L6 18" />
+          </svg>
+        );
+      case "repo":
+      case "code":
+      default:
+        return (
+          <svg {...common}>
+            <polyline vectorEffect="non-scaling-stroke" points="16 18 22 12 16 6" />
+            <polyline vectorEffect="non-scaling-stroke" points="8 6 2 12 8 18" />
+          </svg>
+        );
+    }
+  };
 
   // --- CONTEXTUAL ICON SWAP (Single-node CSS animation: immune to AnimatePresence overlap) ---
   const IconSwap = ({ activeKey, children }) => (
@@ -551,12 +642,16 @@
 
   window.PortfolioUI = {
     ArrowUpRightIcon,
+    ArrowLeftIcon,
+    ArrowRightIcon,
     CopyIcon,
     CheckIcon,
     SunIcon,
     MoonIcon,
     SpeakerIcon,
     SpeakerMutedIcon,
+    GithubIcon,
+    ProjectIcon,
     IconSwap,
     PortfolioShell
   };

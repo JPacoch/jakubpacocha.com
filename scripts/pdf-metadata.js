@@ -37,8 +37,8 @@ function formatPdfDate(date) {
 
 /**
  * Appends a spec-compliant PDF 1.4 incremental update with a fresh `/Info` dictionary
- * containing Title, Author, Subject, Keywords, Creator, Producer, CreationDate, and ModDate.
- * Leaves all original PDF objects, tagged structure trees, fonts, and byte offsets untouched.
+ * containing Title, Author, Subject, Keywords, Creator, Producer, CreationDate and ModDate.
+ * Leaves all original PDF objects, tagged structure trees, fonts and byte offsets untouched.
  */
 function applyPdfMetadata(pdfBuffer, metadata = {}) {
   const buf = Buffer.isBuffer(pdfBuffer) ? pdfBuffer : Buffer.from(pdfBuffer);

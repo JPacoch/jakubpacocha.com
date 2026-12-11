@@ -5,6 +5,7 @@
 ## Primary Pages
 
 - [Portfolio](https://jakubpacocha.com/): Overview, live GitHub activity, selected projects, writing and core focus areas.
+- [Projects](https://jakubpacocha.com/projects): Full archive of web applications, research artifacts, civic tools and open-source repositories.
 - [Curriculum Vitae](https://jakubpacocha.com/cv): Full work experience, technical capabilities and academic background.
 - [Resume (PDF)](https://jakubpacocha.com/assets/resume.pdf): Downloadable A4 resume.
 
@@ -14,8 +15,9 @@
 - [WideAwake](https://wideawake.jakubpacocha.com/): Zero-dependency Windows keep-awake utility (C# / .NET).
 - [Happy-Edge Disproof](https://happy-edge.jakubpacocha.com/): Disproof of the Parallel-Flip Happy Edge Conjecture for Planar Triangulations - Lean 4 kernel-certified 14-point witness and infinite Ω(n)-gap Half-Zipper family.
 - [OweWho](https://owewho.jakubpacocha.com/): Group expense & travel debt settlement web app.
-- [Cabinet Quotes](https://quotes.fromthecabinet.com/): Distraction-free literary commonplace book.
+- [Cabinet Quotes](https://quotes.fromthecabinet.com/): Curated quotes storage.
 - [Gallery](https://gallery.jakubpacocha.com/): Private photography archive.
+- [Ostrzółka](https://ostrzolka.vercel.app/): Municipal heritage database for NGOs.
 
 ## Selected Writing
 

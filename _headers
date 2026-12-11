@@ -16,6 +16,12 @@
 /cv.html
   Cache-Control: public, max-age=300, must-revalidate
 
+/projects
+  Cache-Control: public, max-age=300, must-revalidate
+
+/projects.html
+  Cache-Control: public, max-age=300, must-revalidate
+
 /assets/css/*
   Cache-Control: public, max-age=300, must-revalidate
 

@@ -6,10 +6,7 @@
   --contrib-3: #be3e5c;
   --contrib-4: #881337;
 
-  /* Paper Thumbnail & Icon Tile Shadows */
-  --shadow-tile:
-    0px 0px 0px 1px oklch(0 0 0 / 0.06),
-    0px 1px 2px 0px oklch(0 0 0 / 0.04);
+  /* Paper Thumbnail Shadow */
   --shadow-paper:
     0px 0px 0px 1px oklch(0 0 0 / 0.08),
     0px 2px 5px -1px oklch(0 0 0 / 0.06);
@@ -23,7 +20,6 @@ html[data-theme="dark"] {
   --contrib-3: #e57389;
   --contrib-4: #f29aac;
 
-  --shadow-tile: 0px 0px 0px 1px oklch(1 0 0 / 0.08);
   --shadow-paper: 0px 0px 0px 1px oklch(1 0 0 / 0.1);
 }
 
@@ -50,15 +46,6 @@ html[data-theme="dark"] {
   }
 }
 
-.icon-tile {
-  background-color: var(--color-surface);
-  border: 1px solid transparent;
-  box-shadow: var(--shadow-tile);
-  transition-property: transform, background-color, box-shadow;
-  transition-duration: 180ms;
-  transition-timing-function: ease-out;
-}
-
 .paper-thumb {
   background-color: var(--color-canvas);
   border: 1px solid transparent;
@@ -69,24 +56,6 @@ html[data-theme="dark"] {
 }
 
 @media (hover: hover) {
-  /* Sibling dimming on list hover */
-  .focus-list:hover .focus-list-item:not(:hover) {
-    opacity: 0.45;
-  }
-
-  .focus-list-item:hover {
-    background-color: var(--color-surface);
-  }
-
-  .focus-list-item:hover .row-arrow {
-    opacity: 1;
-    transform: translate(2px, -2px);
-  }
-
-  .focus-list-item:hover .icon-tile {
-    transform: scale(1.04);
-  }
-
   .focus-list-item:hover .paper-thumb {
     transform: translateY(-2px) rotate(-3deg);
   }

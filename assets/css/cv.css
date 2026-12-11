@@ -19,12 +19,6 @@
   }
 }
 
-@media (hover: hover) {
-  .back-link:hover .back-arrow {
-    transform: translateX(-2px);
-  }
-}
-
 @media print {
   html,
   body {

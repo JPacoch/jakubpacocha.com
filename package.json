@@ -1,6 +1,7 @@
 {
   "name": "jakubpacocha-portfolio",
   "scripts": {
+    "dev": "bunx serve .",
     "generate-pdf": "LD_LIBRARY_PATH=./.libs/usr/lib/x86_64-linux-gnu node scripts/generate-pdf.js"
   },
   "dependencies": {
