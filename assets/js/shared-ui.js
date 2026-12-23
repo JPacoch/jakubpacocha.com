@@ -321,6 +321,65 @@
             <path vectorEffect="non-scaling-stroke" d="m21 15-4.5-4.5a2 2 0 0 0-2.83 0L6 18" />
           </svg>
         );
+      case "map":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 0 1 16 0Z" />
+            <circle vectorEffect="non-scaling-stroke" cx="12" cy="10" r="3" />
+          </svg>
+        );
+      case "snippet":
+        return (
+          <svg {...common}>
+            <rect vectorEffect="non-scaling-stroke" width="18" height="16" x="3" y="4" rx="2.5" />
+            <path vectorEffect="non-scaling-stroke" d="m8 10 2.5 2-2.5 2" />
+            <path vectorEffect="non-scaling-stroke" d="M13 14h3" />
+          </svg>
+        );
+      case "disk":
+        return (
+          <svg {...common}>
+            <circle vectorEffect="non-scaling-stroke" cx="12" cy="12" r="9" />
+            <path vectorEffect="non-scaling-stroke" d="M12 3v9l6.36 6.36" />
+          </svg>
+        );
+      case "palette":
+        return (
+          <svg {...common}>
+            <polygon vectorEffect="non-scaling-stroke" points="12 2 2 7 12 12 22 7 12 2" />
+            <polyline vectorEffect="non-scaling-stroke" points="2 12 12 17 22 12" />
+            <polyline vectorEffect="non-scaling-stroke" points="2 17 12 22 22 17" />
+          </svg>
+        );
+      case "sparkles":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M12 3v3" />
+            <path vectorEffect="non-scaling-stroke" d="M12 18v3" />
+            <path vectorEffect="non-scaling-stroke" d="M3 12h3" />
+            <path vectorEffect="non-scaling-stroke" d="M18 12h3" />
+            <path vectorEffect="non-scaling-stroke" d="m6.34 6.34 2.12 2.12" />
+            <path vectorEffect="non-scaling-stroke" d="m15.54 15.54 2.12 2.12" />
+            <path vectorEffect="non-scaling-stroke" d="m17.66 6.34-2.12 2.12" />
+            <path vectorEffect="non-scaling-stroke" d="m8.46 15.54-2.12 2.12" />
+          </svg>
+        );
+      case "document":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+            <path vectorEffect="non-scaling-stroke" d="M14 2v4a2 2 0 0 0 2 2h4" />
+            <path vectorEffect="non-scaling-stroke" d="M8 13h8" />
+            <path vectorEffect="non-scaling-stroke" d="M8 17h5" />
+          </svg>
+        );
+      case "manuscript":
+        return (
+          <svg {...common}>
+            <path vectorEffect="non-scaling-stroke" d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" />
+            <path vectorEffect="non-scaling-stroke" d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" />
+          </svg>
+        );
       case "repo":
       case "code":
       default:

@@ -11,13 +11,20 @@
 
 ## Selected Projects
 
-- [From the Cabinet](https://fromthecabinet.com/): Philosophical & theological essay archive.
-- [WideAwake](https://wideawake.jakubpacocha.com/): Zero-dependency Windows keep-awake utility (C# / .NET).
-- [Happy-Edge Disproof](https://happy-edge.jakubpacocha.com/): Disproof of the Parallel-Flip Happy Edge Conjecture for Planar Triangulations - Lean 4 kernel-certified 14-point witness and infinite Ω(n)-gap Half-Zipper family.
-- [OweWho](https://owewho.jakubpacocha.com/): Group expense & travel debt settlement web app.
-- [Cabinet Quotes](https://quotes.fromthecabinet.com/): Curated quotes storage.
-- [Gallery](https://gallery.jakubpacocha.com/): Private photography archive.
-- [Ostrzółka](https://ostrzolka.vercel.app/): Municipal heritage database for NGOs.
+- [From the Cabinet](https://fromthecabinet.com/): Philosophical & theological essay archive (https://github.com/JPacoch/cabinet).
+- [wkwadrans](https://wkwadrans.jakubpacocha.com/): 15-minute city accessibility toolkit with interactive web maps, a Rust routing core and a Python GIS library (https://github.com/JPacoch/wkwadrans).
+- [Snippetary](https://snippetary.jakubpacocha.com/): Fast, local-first code snippet and secrets manager (https://github.com/JPacoch/snippetary).
+- [WideAwake](https://wideawake.jakubpacocha.com/): Zero-dependency Windows keep-awake utility inspired by Caffeine (https://github.com/JPacoch/WideAwake).
+- [Cabinet Quotes](https://quotes.fromthecabinet.com/): Curated quotes storage and weekly quote subpage for From the Cabinet.
+- [Gallery](https://gallery.jakubpacocha.com/): Photography portfolio with WebGL shader effects, GSAP animations and Cloudinary integration.
+- [Happy-Edge Disproof](https://happy-edge.jakubpacocha.com/): Disproof of the Parallel-Flip Happy Edge Conjecture for Planar Triangulations (SoCG 2026) - Lean 4 kernel-certified 14-point witness and infinite Ω(n)-gap Half-Zipper family (https://github.com/JPacoch/parallel-flip-happy-edge).
+- [djanitor](https://djanitor.jakubpacocha.com/): Fast, desktop-oriented disk space analyser (https://github.com/JPacoch/djanitor).
+- [OweWho](https://owewho.jakubpacocha.com/): Never miss a bill when travelling with friends - group expense tracking and travel debt settlement web app.
+- [design-skills](https://github.com/JPacoch/design-skills): Portable Agent Skills (SKILL.md) for UI color systems and web typography.
+- [unbotify](https://github.com/JPacoch/unbotify): Portable Agent Skills (SKILL.md) for removing AI writing tells, cleaning code slop and auditing repositories.
+- [pdf-to-md](https://github.com/JPacoch/pdf-to-md): Local PDF-to-Markdown conversion pipeline built on Docling and PyMuPDF for academic papers.
+- [academic_papex](https://github.com/JPacoch/academic_papex): Modular Markdown-to-LaTeX academic paper template built on Quarto, TinyTeX and LaTeX.
+- [Ostrzółka](https://ostrzolka.vercel.app/): Municipal heritage database for NGOs (https://github.com/ostrzolka).
 
 ## Selected Writing
 

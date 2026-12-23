@@ -169,7 +169,7 @@
             </div>
 
             <p className="text-[1.0625rem] sm:text-[1.125rem] text-ink-secondary leading-[1.7] text-pretty max-w-[60ch]">
-              The complete catalog of web applications, research artifacts, civic data tools and open-source repositories  including work outside the homepage highlights.
+              The complete catalog of web applications, research artifacts, civic data tools, agent skills and open-source repositories, including work outside the homepage highlights.
             </p>
           </header>
         </motion.div>
@@ -332,6 +332,29 @@
                           </a>
                         </div>
                       </div>
+
+                      {Array.isArray(proj.extraLinks) && proj.extraLinks.length > 0 && (
+                        <div className="px-3.5 sm:px-4 pb-4 -mt-1.5 ps-[74px] sm:ps-[80px] flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[0.8125rem] text-ink-muted">
+                          {proj.extraLinksLabel && (
+                            <span className="text-ink-muted/80">{proj.extraLinksLabel}:</span>
+                          )}
+                          {proj.extraLinks.map((extra, extraIdx) => (
+                            <React.Fragment key={extra.url}>
+                              {extraIdx > 0 && <span aria-hidden="true" className="opacity-40">/</span>}
+                              <a
+                                href={extra.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onFocus={() => send({ type: "INSPECT_PROJECT", id: proj.id })}
+                                onBlur={() => send("LEAVE_PROJECT")}
+                                className="muted-link inline-flex items-center gap-0.5 text-[0.8125rem]"
+                              >
+                                <span>{extra.label}</span>
+                              </a>
+                            </React.Fragment>
+                          ))}
+                        </div>
+                      )}
                     </motion.article>
                   );
                 })}
